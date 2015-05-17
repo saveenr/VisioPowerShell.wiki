@@ -1,14 +1,9 @@
-# Visio PowerShell User Guide
-Author: Saveen Reddy
-Author email: saveenr@live.com
-Updated: 2015/05/17
-Version this Document covers: VisioPS 1.2.205
+# Visio PowerShell
 
-# Introduction
-I wrote this PowerShell module (abbreviated as VisioPS) to simplify automating common tasks with Visio 2010 and above.  
+Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies automating tasks with Visio 2010 and above.  
 
 
-# Demonstration
+## Demonstration
 This presentation at the PowerShell Summit 2014 demonstrates the basics: 
 https://vimeo.com/94408016
 
@@ -250,5 +245,4 @@ We could have also written:
 
 	Set-VisioText "Hello World" -Shapes $shape
 Which would have accomplished the same thing.
-
 
