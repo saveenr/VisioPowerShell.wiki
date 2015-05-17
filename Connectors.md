@@ -1,8 +1,6 @@
 # Connectors
 
-# Connecting Shapes
-
-Select two shapes and then use Connect-Shape
+Select two shapes and then use **Connect-Shape**
 
 	$basic_stencil = Open-VisioDocument "basic_u.vss"
 	$rectangle_master = Get-VisioMaster -Master "Rectangle" -Stencil $basic_stencil
