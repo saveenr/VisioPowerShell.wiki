@@ -5,13 +5,6 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 
 **Watch this video** for a demonstration: **https://vimeo.com/94408016**
 
-## What you'll like
-
-**Performance** - Whenever possible this module communicates and controls Visio using high-performance techniques.
-
-**PowerShell-Friendly** - This isn't just some object-model wrapper on top of Visio. It was designed from the beginning to work in a way that makes it convenient for PowerShell users.
-
-
 ## Install it!
 * The Download and Launch the **[Installer](https://onedrive.live.com/?cid=1FF099EDB1C7EBFA&id=1ff099edb1c7ebfa%21172644)**
 * VisioPS will be placed in here:
@@ -29,6 +22,13 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 	$master = Get-VisioMaster "Rectangle" $basic_u
 	$shape = New-VisioShape $master 3,3
 	Set-VisioText "Hello World"
+
+## What you'll like
+
+**Performance** - Whenever possible this module communicates and controls Visio using high-performance techniques.
+
+**PowerShell-Friendly** - This isn't just some object-model wrapper on top of Visio. It was designed from the beginning to work in a way that makes it convenient for PowerShell users.
+
 
 ### Context Sensitive Commands
 
