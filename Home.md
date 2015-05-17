@@ -13,7 +13,7 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 <MyDocuments>/Windows PowerShell/Modules/Visio
 ```
 
-Here's a quick Hello World script
+###Hello World
 
 	Import-Module Visio
 	New-VisioApplication
@@ -23,7 +23,7 @@ Here's a quick Hello World script
 	$shape = New-VisioShape $master 3,3
 	Set-VisioText "Hello World"
 
-## What you'll like
+### What you'll like
 
 **Performance** - Whenever possible this module communicates and controls Visio using high-performance techniques.
 
