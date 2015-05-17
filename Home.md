@@ -20,43 +20,7 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 <MyDocuments>/Windows PowerShell/Modules/Visio
 ```
 
-## Walkthrough
-
-First, start PowerShell and import the Visio module
-
-	Import-Module Visio
-
-Create a new Visio Application.
-
-	New-VisioApplication
-
-Create a new document
-
-	New-VisioDocument
-
-
-A new Visio document always has a single page so we don't have to create a page manually
-
-
-Typically Visio documents are drawn by dropping Masters from Stencils.  So let's start by loading the "Basic Shapes" stencil
-
-	$basic_u = Open-VisioDocument basic_u.vss
-
-And now find the master called "Rectangle"
-
-	$master = Get-VisioMaster "Rectangle" $basic_u
-
-Create a shape using the Rectangle master
-
-	$shape = New-VisioShape $master 3,3
-
-Now set the text of the shape
-
-	Set-VisioText "Hello World"
-
-## The Full Hello World Script
-
-The full script looks like this
+## Hello World 
 
 	Import-Module Visio
 	New-VisioApplication
