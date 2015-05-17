@@ -3,43 +3,34 @@
 Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies automating tasks with Visio 2010 and above.  
 
 
-## Demo Video
-I gave a demonstration about PowerShell and Visio at the the PowerShell Summit 2014. It's a good way to see how this module works and what you can do with it. Also you'll likely learn something about Visio.
-
-https://vimeo.com/94408016
+**Watch this video** for a demonstration: **https://vimeo.com/94408016**
 
 ## What you'll like
 
-### Performance
-Whenever possible this module communicates and controls Visio using high-performance techniques.
+**Performance** - Whenever possible this module communicates and controls Visio using high-performance techniques.
 
-### PowerShell-Friendly
-This isn't just some object-model wrapper on top of Visio. It was designed from the beginning to work in a way that makes it convenient for PowerShell users.
+**PowerShell-Friendly** - This isn't just some object-model wrapper on top of Visio. It was designed from the beginning to work in a way that makes it convenient for PowerShell users.
 
 
 ## Install it!
-* The Installer is here: http://visioautomation.codeplex.com/releases
-* Click on the MSI to start the installation.
+* The Download and Launch the **[Installer](https://onedrive.live.com/?cid=1FF099EDB1C7EBFA&id=1ff099edb1c7ebfa%21172644)**
 * VisioPS will be placed in here:
 
 ```	
 <MyDocuments>/Windows PowerShell/Modules/Visio
 ```
 
-##Getting Started
+## Walkthrough
 
-
-Let's cover a simple example that illustrates a lot about how to use VisioPS. First Start PowerShell
-
-Then import the module
+First, start PowerShell and import the Visio module
 
 	Import-Module Visio
 
-Now create a new Visio Application
+Create a new Visio Application.
 
 	New-VisioApplication
 
-By default an application has no documents, so we create one
+Create a new document
 
 	New-VisioDocument
 
@@ -47,20 +38,19 @@ By default an application has no documents, so we create one
 A new Visio document always has a single page so we don't have to create a page manually
 
 
-Typically Visio documents are drawn by dropping Masters from Stencils.  So let's start by loading the Basic Shapes stencil
+Typically Visio documents are drawn by dropping Masters from Stencils.  So let's start by loading the "Basic Shapes" stencil
 
 	$basic_u = Open-VisioDocument basic_u.vss
 
-And now find the master we are interested in which is called "Rectangle"
+And now find the master called "Rectangle"
 
 	$master = Get-VisioMaster "Rectangle" $basic_u
 
-And now we create a shape using the Rectangle master
+Create a shape using the Rectangle master
 
 	$shape = New-VisioShape $master 3,3
 
-
-Now let's set the text of the shape
+Now set the text of the shape
 
 	Set-VisioText "Hello World"
 
@@ -69,17 +59,14 @@ Now let's set the text of the shape
 The full script looks like this
 
 	Import-Module Visio
-	
+	New-VisioApplication
 	New-VisioDocument
-	
 	$basic_u = Open-VisioDocument basic_u.vss
 	$master = Get-VisioMaster "Rectangle" $basic_u
 	$shape = New-VisioShape $master 3,3
-	
 	Set-VisioText "Hello World"
 
-
-## Context Sensitive Commands
+### Context Sensitive Commands
 
 Notice that in these commands, we never had to identify the target of the operation.
 
