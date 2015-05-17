@@ -5,7 +5,7 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 
 **Watch this video** for a demonstration: **https://vimeo.com/94408016**
 
-## Install it!
+### Install it!
 * The Download and Launch the **[Installer](https://onedrive.live.com/?cid=1FF099EDB1C7EBFA&id=1ff099edb1c7ebfa%21172644)**
 * VisioPS will be placed in here:
 
@@ -13,7 +13,7 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 <MyDocuments>/Windows PowerShell/Modules/Visio
 ```
 
-## Hello World 
+Here's a quick Hello World script
 
 	Import-Module Visio
 	New-VisioApplication
