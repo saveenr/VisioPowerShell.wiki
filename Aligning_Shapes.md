@@ -1,10 +1,20 @@
-# Align Shapes Horizontally or Vertically
+# Aligning Shapes
 
-	Invoke-VisioAlignShape -Vertical Top
+### Align Shapes Vertically
 
-	Invoke-VisioAlignShape -Horizontal Left
+    Invoke-VisioAlignShape -Vertical Top
+    Invoke-VisioAlignShape -Vertical Center
+    Invoke-VisioAlignShape -Vertical Bottom
+    Invoke-VisioAlignShape -Vertical None
 
-	Invoke-VisioAlignShape -Horizontal Left -Vertical Bottom
+### Align Shapes Horizontally
 
-Possible values for Vertical = Bottom | Center | Top | None
-Possible values for Horizontal = Left | Center | Right | None
+    Invoke-VisioAlignShape -Horizontal Left
+    Invoke-VisioAlignShape -Horizontal Center
+    Invoke-VisioAlignShape -Horizontal Right
+    Invoke-VisioAlignShape -Horizontal None
+
+### Align Shapes Horizontally and Vertically at the same time
+
+    Invoke-VisioAlignShape -Horizontal Left -Vertical Bottom
+
