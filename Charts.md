@@ -1,6 +1,6 @@
 # Charts
 
-# Drawing a Pie Chart
+### Drawing a Pie Chart
 
 	$centerx = 1
 	$centery = 1
@@ -9,7 +9,7 @@
 	$chart1 = New-VisioPieChart $centerx $centery $radius $values
 	$chart1 | Out-Visio
 
-# Drawing a Doughnut Chart
+### Drawing a Doughnut Chart
 
 Using -InnerRadius allows for a doughnut chart
 
