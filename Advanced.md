@@ -1,10 +1,6 @@
 
 # Using the VisioAutomation Assembly
-Sometimes you may need to directly use types in the VisioAutomation assembly. 
-
-Use the **Get-VisioAutomationAssembly** to get the assembly object. Then load the assembly from disk. Then you can use the **New-Object** cmdlet to create VisioAutomation objects directly.
-
-Below is an example of creating a new VisioAutomation.Drawing.Point object
+Sometimes you may need to directly use types in the VisioAutomation assembly. The sample below shows you how to load it into your PowwerShell session
 
 	VisioAutomation.Drawing.Rectangle.
 	$asm = Get-VisioAutomationAssembly
