@@ -1,18 +1,18 @@
 # Custom Properties (Shape Data)
 
+### Setting a Custom Property
 	Set-VisioCustomProperty "foo" "BAR"
-# Get Custom Properties
+
+### Get Custom Properties
 
 	$props = Get-VisioCustomProperty
 
-# Here is a more complete example.
+### Here is a more complete example.
 
 	$doc = New-VisioDocument
 	$stencil_net = Open-VisioDocument "Basic Network Diagram.vst"
-	$stencil_comp = Open-VisioDocument "Computers and Monitors.vss"
-	
-	$pc_master = Get-VisioMaster -Master "PC" -Stencil $stencil_comp 
-	
+	$stencil_comp = Open-VisioDocument "Computers and Monitors.vss"	
+	$pc_master = Get-VisioMaster -Master "PC" -Stencil $stencil_comp 	
 	$shapes = New-VisioShape -Masters $pc_master -Points 2.2,6.8
 	$shape1 = $shapes[0]
 	
@@ -32,7 +32,7 @@
 	    Write-Host $propname = $custompropcells.Value.Formula
 	}
 
-# Delete a Custom Property
+### Delete a Custom Property
 
 	Remove-VisioCustomProperty "foo"
 
