@@ -1,9 +1,8 @@
 
-Draw a Directed Graph from script
+# Draw a Directed Graph 
 
-	Import-Module Visio
 
-# We'll need these DLLs
+### We'll need these DLLs
 
 	$VA_path = "C:\Users\Saveen\Documents\WindowsPowershell\Modules\Visio"
 	$VA_dll = Join-Path $VA_path "VisioAutomation.dll"
@@ -11,7 +10,7 @@ Draw a Directed Graph from script
 	$VA_asm = [System.Reflection.Assembly]::LoadFrom($VA_dll)
 	$VAS_asm = [System.Reflection.Assembly]::LoadFrom($VAS_dll)
 
-# Create the Graph
+### Create the Graph
 
 	$d = New-VisioDirectedGraph
 	$n1 = $d.AddShape("1","Node1", "BASIC_U.VSS", "Rectangle")
@@ -20,13 +19,13 @@ Draw a Directed Graph from script
 
 The below renders it via MSAGL
 
-		$options = New-Object VisioAutomation.Models.DirectedGraph.MSAGLLayoutOptions
+	$options = New-Object VisioAutomation.Models.DirectedGraph.MSAGLLayoutOptions
 	New-VisioApplication
 	New-VisioDocument
 	$p = New-VisioPage
 	$d.Render($p,$options)
 
-The code below renders it via Visio's algorithms
+The code below renders it via Visio's layout algorithms
 
 	# Render
 	$options = New-Object VisioAutomation.Models.DirectedGraph.VisioLayoutOptions
@@ -35,12 +34,12 @@ The code below renders it via Visio's algorithms
 	$p = New-VisioPage
 	$d.Render($p,$options)
 
-# Draw a Directed Graph from XML
+### Draw a Directed Graph from XML
 
 	$dg = Import-VisioModel c:\foo.xml
 	$dg | Out-Visio
 
-## Sample Directed Graph 1
+#### Sample Directed Graph XML 1
 	<directedgraph>
 	  <page>
 	    <renderoptions
@@ -72,7 +71,7 @@ The code below renders it via Visio's algorithms
 	
 	</directedgraph>
 
-## Sample Directed Graph 2
+## Sample Directed Graph XML 2
 	<directedgraph> 
 	  <page>
 	    
@@ -117,7 +116,7 @@ The code below renders it via Visio's algorithms
 	  </page>
 	</directedgraph>
 
-## Sample Directed Graph 3
+## Sample Directed Graph XML 3
 	
 	<directedgraph>
 	    
@@ -162,7 +161,7 @@ The code below renders it via Visio's algorithms
 	  </page>
 	</directedgraph>
 
-## Sample Directed Graph 4
+## Sample Directed Graph XML 4
 
 	<directedgraph>
 	  <page>
