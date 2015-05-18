@@ -1,6 +1,6 @@
 # Troubleshooting
 
-## Clean-Reinstall Procedure
+### Clean-Reinstall Procedure
 * Close all instances of **PowerShell** and **PowerShell ISE** and any other PoweShell clients 
 * Go to **Start > Control Panel > Programs** and uninstall VisioPS
 * **Start > Run** to the %USERPROFILE%\Documents\WindowsPowershell\Modules folder
