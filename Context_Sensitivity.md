@@ -1,21 +1,26 @@
 
 ### Context Sensitive Commands
 
-Notice that in these commands, we never had to identify the target of the operation.
+For most cmdlets you never never had to identify the target of the operation.
 
-For example, we didn't have to saw which document to load the stencil into - VisioPS will simply use the currently active document
+For example in the example below there are no shapes identified. The operation works against the currently selected shape
 
-Likewise we didn't have to identify which page to put the shape on, VisioPS will assume the currently active page
+	Set-VisioText "Hello World"
 
-When we called Set-VisioText text at the end we didn't specify which shapes to target, VisioPS will automatically target the currently selected shapes
+Another example below shows that a new page is created - and it will be created in the currently active document.
+
+	New-VisioPage
+
 
 ### Overriding Context Sensitivity
 
-Context sensitive cmdlets make it simpler to automate Visio interactively, however sometimes you don't care about that and what to specify the targets explicitly. For that reason many cmdlets have parameters that let you specify exactly which Document, Page, or Shape you want to target. These will be visible as the following parameters on a number of cmdlets.
+Context sensitive cmdlets make it simpler to automate Visio interactively, however sometimes you don't care about that and what to specify the targets explicitly. 
+
+For that reason many cmdlets have parameters that let you specify exactly which Document, Page, or Shape you want to target. These will be visible as the following parameters on a number of cmdlets.
 
 * -Documents
-*	-Pages
-*	-Shapes
+* -Pages
+* -Shapes
 
 In the example above we wrote:
 
@@ -24,4 +29,5 @@ In the example above we wrote:
 We could have also written:
 
 	Set-VisioText "Hello World" -Shapes $shape
+
 Which would have accomplished the same thing.
