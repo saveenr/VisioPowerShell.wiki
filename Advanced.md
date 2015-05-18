@@ -15,9 +15,7 @@ Sometimes you may need to directly use types in the VisioAutomation assembly. Th
 
 Most of the logic in VisioPS is actually implemented by a layer called **VisioAutomation.Scripting**. There is a ScriptingSession object that takes care of most of the hard work of implementing an interactive tool that interacts with Visio. 
 
-VisioPS is little more than a PowerShell-oriented wrapper around the **ScriptingSession** object.
-
-Sometimes you will find it useful to directly interact with the ScriptingSession. You can get the current SciptingSession object by using the **Get-VisioAutomationScriptingSession** cmdlet.
+You can get the current SciptingSession object by using the **Get-VisioAutomationScriptingSession** cmdlet.
 
 	$ss = Get-VisioAutomationScriptingSession
 
