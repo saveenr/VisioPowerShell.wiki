@@ -1,6 +1,7 @@
 # Using the ShapeSheet
 
 There are four useful cmdlets for examining and editing the ShapeSheets. Two cmdlets work on Shape objects and two cmdlets work on Page objects.
+
 * Get-VisioShapeCell
 * Set-VisioShapeCell
 * Get-VisioPageCell
@@ -8,10 +9,10 @@ There are four useful cmdlets for examining and editing the ShapeSheets. Two cmd
 
 # Retrieving Cell Values
 
-
 	Get-VisioShapeCell -Cell FillForegnd
 
 Output:
+
 	FillForegnd 
 	-----------
 	RGB(255,200,50)
@@ -19,7 +20,6 @@ Output:
 	RGB(255,0,0)
 
 Multiple values can be retrieved
-
 
 	Get-VisioShapeCell -Cell FillForegnd,FillPattern
 
