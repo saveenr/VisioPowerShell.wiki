@@ -13,22 +13,22 @@ There are four useful cmdlets for examining and editing the ShapeSheets. Two cmd
 
 Output:
 
-	FillForegnd 
-	-----------
-	RGB(255,200,50)
-	RGB(255,128,50)
-	RGB(255,0,0)
+ShapeID FillForegnd                          
+------- -----------                          
+      4 THEMEGUARD(RGB(74,121,217))          
+      3 THEMEVAL()                           
+      2 THEMEGUARD(THEMEVAL("VariantColor6"))
 
 Multiple values can be retrieved
 
 	Get-VisioShapeCell -Cell FillForegnd,FillPattern
 
 
-	FillForegnd     FillPattern
-	-----------     -----------
-	RGB(255,200,50) 1
-	RGB(255,128,50) 1   
-	RGB(255,0,0)    1
+ShapeID FillForegnd                                                 FillPattern
+------- -----------                                                 -----------
+      4 THEMEGUARD(RGB(74,121,217))                                 THEMEVAL() 
+      3 THEMEVAL()                                                  THEMEVAL() 
+      2 THEMEGUARD(THEMEVAL("VariantColor6"))                       THEMEVAL() 
 
 With Get-VisioShapeCell you can also specify which shapes to look at via the -Shapes parameter, otherwise the active selection is used.
 
@@ -38,22 +38,23 @@ Below are examples of how to retrieve cell values with Get-VisioPageCell
 
 Will return
 
-	PageWidth PageHeight
-	--------- ----------    
-	8.5 in    11 in
+	ShapeID PageWidth PageHeight
+	------- --------- ----------    
+	      0 8.5 in    11 in
 
 The Get-VIsioPageCell cmdlet always only works with the active page.
+
 Both Get-VIsioPageCell and Get-VIsioPageCell by default return formulas for those cells. 
 
 This is clear if you get the LocPinX amd LocPinY cells.
 
 	Get-VisioShapeCell -Cell LocPinX,LocPinY
 
-	LocPinX    LocPinY
-	-------    -------
-	Width*0.5  Height*0.5
-	Width*0.5  Height*0.5    
-	Width*0.5  Height*0.5
+	ShapeID LocPinX    LocPinY
+	------- -------    -------
+	      4 Width*0.5  Height*0.5
+	      3 Width*0.5  Height*0.5    
+	      2 Width*0.5  Height*0.5
 
 If want the results, use the -GetResults parameter.
 
@@ -68,7 +69,7 @@ If want the results, use the -GetResults parameter.
 
 By default the results are returned as strings. However, this can be controlled with the -ResultType parameter which supports these values: Double, Integer, String
 
-	Get-VisioShapeCell LocPinX, LocPinY -GetResults -ResultType Double
+	Get-VisioShapeCell -Cells LocPinX,LocPinY -GetResults -ResultType Double
 
 	LocPinX LocPinY
 	------- ------- 
