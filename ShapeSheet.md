@@ -102,3 +102,7 @@ To set the value of a ShapeSheet cell use Set-VisioShapeCell and pass in a dicti
 Using Set-VisioPageCell to set page properties. In the example below, the active page is resized.
 
 	Set-VisioPageCell @{ PageWidth=3 ; PageHeight=4}
+
+Set all Visio Pages to the Same Width
+
+	Set-VisioPageCell @{ PageWidth=1 } -Pages (Get-VisioPage * )
