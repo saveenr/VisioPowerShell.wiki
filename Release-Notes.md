@@ -1,10 +1,8 @@
 ## Visio PowerShell Release Notes
 
+### Version 1.2.210
 
-
-
-## Change Log
-
+A recent change meant that Set-VisioPageCell and Set-VisioShapeCell no longer worked. Both are fixed now.
 
 ### Version 1.2.209
 
