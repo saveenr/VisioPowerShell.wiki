@@ -32,3 +32,6 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 
 ### Similar Projects
 * [PowerShell Visio Automation](https://github.com/jrich523/PSVA)
+
+### Links
+* [Hey, Scripting Guy! Can I Make a Microsoft Visio Drawing with Network Shapes and Symbols?](http://blogs.technet.com/b/heyscriptingguy/archive/2010/01/12/hey-scripting-guy-january-12-2010.aspx)
