@@ -21,7 +21,7 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 	$basic_u = Open-VisioDocument basic_u.vss
 	$master = Get-VisioMaster "Rectangle" $basic_u
 	$shape = New-VisioShape $master 3,3
-	Set-VisioText "Hello World"
+	Set-VisioShapeText "Hello World"
 
 ### What you'll like
 
