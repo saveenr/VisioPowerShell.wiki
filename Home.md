@@ -30,3 +30,5 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 **PowerShell-Friendly** - This isn't just some object-model wrapper on top of Visio. It was designed from the beginning to work in a way that makes it convenient for PowerShell users.
 
 
+### Similar Projects
+* [PowerShell Visio Automation](https://github.com/jrich523/PSVA)
