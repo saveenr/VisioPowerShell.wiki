@@ -10,7 +10,7 @@ Visio Documents can't have zero pages. If you create a new document you are guar
 
 	foreach ($i in (0..19)) { New-VisioPage }
 
-## Create a new page with a specific size and anme
+## Create a new page with a specific size and name
 	New-VisioPage -Width 10.0 -Height 4.0 -Name "MyPage1"
 
 ## Get All Pages from Active Document
