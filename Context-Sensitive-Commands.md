@@ -5,7 +5,7 @@ For most cmdlets you never never had to identify the target of the operation.
 
 For example in the example below there are no shapes identified. The operation works against the currently selected shape
 
-	Set-VisioText "Hello World"
+	Set-VisioShapeText "Hello World"
 
 Another example below shows that a new page is created - and it will be created in the currently active document.
 
@@ -24,10 +24,10 @@ For that reason many cmdlets have parameters that let you specify exactly which 
 
 In the example above we wrote:
 
-	Set-VisioText "Hello World"
+	Set-VisioShapeText "Hello World"
 
 We could have also written:
 
-	Set-VisioText "Hello World" -Shapes $shape
+	Set-VisioShapeText "Hello World" -Shapes $shape
 
 Which would have accomplished the same thing.
