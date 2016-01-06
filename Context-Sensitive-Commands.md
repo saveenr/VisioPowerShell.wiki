@@ -1,5 +1,5 @@
 
-### Context Sensitive Commands
+### Context-Sensitive Commands
 
 For most Visio PowerShell cmdlets you never need to identify the target of the operation.
 
