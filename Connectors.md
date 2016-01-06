@@ -1,5 +1,3 @@
-# Connectors
-
 ### Connecting Shapes
 
 Select two shapes and then use **Connect-Shape**
