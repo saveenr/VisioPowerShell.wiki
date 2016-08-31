@@ -2,16 +2,16 @@
 
 Evenly Along the x-axis
 
-	Invoke-VisioDistributeShape -Axis XAxis
+	Format-VisioShape -DistributeHorizontal 
 
 Evenly Along the x-axis and maintain a specific distance between shapes
 	
-	Invoke-VisioDistributeShape -Axis XAxis -Distance 0.5
+	Format-VisioShape -DistributeHorizontal -Distance 0.5
 
 Evenly Along the y axis
 
-	Invoke-VisioDistributeShape -Axis YAxis
+	Format-VisioShape -DistributeVertical 
 
 Evenly Along the y-axis and maintain a specific distance between shapes
 
-	Invoke-VisioDistributeShape -Axis YAxis -Distance 0.5
+	Format-VisioShape -DistributeVertical -Distance 0.5
