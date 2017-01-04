@@ -13,9 +13,9 @@
 ### Create the Graph
 
 	$d = New-VisioDirectedGraph
-	$n1 = $d.AddShape("1","Node1", "BASIC_U.VSS", "Rectangle")
-	$n2 = $d.AddShape("2","Node2", "BASIC_U.VSS", "Rounded Rectangle")
-	$d.AddConnection("3",$n1,$n2)
+	$n1 = $d.AddShape("1", "Node1", "BASIC_U.VSS", "Rectangle")
+	$n2 = $d.AddShape("2", "Node2", "BASIC_U.VSS", "Rounded Rectangle")
+	$d.AddConnection("3", $n1, $n2)
 
 The below renders it via MSAGL
 
@@ -23,7 +23,7 @@ The below renders it via MSAGL
 	New-VisioApplication
 	New-VisioDocument
 	$p = New-VisioPage
-	$d.Render($p,$options)
+	$d.Render($p, $options)
 
 The code below renders it via Visio's layout algorithms
 
@@ -32,7 +32,7 @@ The code below renders it via Visio's layout algorithms
 	New-VisioApplication
 	New-VisioDocument
 	$p = New-VisioPage
-	$d.Render($p,$options)
+	$d.Render($p, $options)
 
 ### Draw a Directed Graph from XML
 
