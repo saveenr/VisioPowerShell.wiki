@@ -4,11 +4,10 @@ Visio PowerShell module (aka VisioPS) is a PowerShell module that simplifies aut
 
 
 **Watch this video** for a demonstration: **https://vimeo.com/94408016**
-# The Visio PowerShell module
 
-## Installing
+## Installing The Visio PowerShell module
 
-The official installation method is to [via the PowerShell Gallery](https://www.powershellgallery.com/packages/Visio/)
+Visio PowerShell is published as a module in [the PowerShell Gallery](https://www.powershellgallery.com/packages/Visio/)
 
 To install for all users (needs Admin rights)
 
@@ -18,14 +17,9 @@ To Install for current user
 
     Install-Module Visio CurrentUser
 
-The Install-Module cmdlet comes with PowerShell 5 which comes automatically with Windows 10. For previous versions of windows see the instructions here:https://www.powershellgallery.com/
+The Install-Module cmdlet comes with PowerShell 5 which comes automatically with Microsoft Windows 10. For previous versions of Microsoft Windows see the instructions here:https://www.powershellgallery.com/
 
-
-NOTE: MSIs and ZIP files are no longer released for VisiosPS, instead use the PowerShell Gallery to install the module.
-
-
-
-###Hello World
+## Hello World
 
 	Import-Module Visio
 	New-VisioApplication
@@ -35,15 +29,14 @@ NOTE: MSIs and ZIP files are no longer released for VisiosPS, instead use the Po
 	$shape = New-VisioShape $master 3,3
 	Set-VisioShapeText "Hello World"
 
-### What you'll like
+## Benefits
 
-**Performance** - Whenever possible this module communicates and controls Visio using high-performance techniques.
+**Performance** - Whenever possible this module communicates and controls Visio using high-performance techniques that make it much faster to place shapes and format them as you want.
 
-**PowerShell-Friendly** - This isn't just some object-model wrapper on top of Visio. It was designed from the beginning to work in a way that makes it convenient for PowerShell users.
+**PowerShell-Friendly** - This module was designed from the beginning to work in a way that makes it convenient for PowerShell users. It uses standard PowerShell verbs and idioms to get things done.
 
-
-### Similar Projects
+## Similar Projects
 * [PowerShell Visio Automation](https://github.com/jrich523/PSVA)
 
-### Links
+## Links
 * [Hey, Scripting Guy! Can I Make a Microsoft Visio Drawing with Network Shapes and Symbols?](http://blogs.technet.com/b/heyscriptingguy/archive/2010/01/12/hey-scripting-guy-january-12-2010.aspx)
