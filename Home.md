@@ -36,6 +36,7 @@ The Install-Module cmdlet comes with PowerShell 5 which comes automatically with
 **PowerShell-Friendly** - This module was designed from the beginning to work in a way that makes it convenient for PowerShell users. It uses standard PowerShell verbs and idioms to get things done.
 
 ## Similar Projects
+* [VisioBot3000](https://github.com/MikeShepard/VisioBot3000)
 * [PowerShell Visio Automation](https://github.com/jrich523/PSVA)
 
 ## Links
